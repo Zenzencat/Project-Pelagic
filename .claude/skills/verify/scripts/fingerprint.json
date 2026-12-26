@@ -1,0 +1,42 @@
+{
+  "S1_MOCK_SCENE_001": {
+    "norm_mean_per_channel": [
+      0.055076,
+      0.0
+    ],
+    "positive_px_per_tile": [
+      13904,
+      13730
+    ],
+    "prob_mean": 0.208173
+  },
+  "S1_MOCK_SCENE_002": {
+    "norm_mean_per_channel": [
+      0.062898,
+      0.0
+    ],
+    "positive_px_per_tile": [
+      13225,
+      8337
+    ],
+    "prob_mean": 0.162747
+  },
+  "S1_MOCK_SCENE_003": {
+    "norm_mean_per_channel": [
+      0.060455,
+      0.0
+    ]
+  },
+  "S1_MOCK_SCENE_004": {
+    "norm_mean_per_channel": [
+      0.074407,
+      0.0
+    ]
+  },
+  "S1_MOCK_SCENE_005": {
+    "norm_mean_per_channel": [
+      0.072184,
+      0.0
+    ]
+  }
+}
